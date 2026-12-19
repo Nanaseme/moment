@@ -1,0 +1,11 @@
+# 本地 Rust 工具链
+.tools/
+
+# Rust 构建产物
+app/target/
+
+# 运行时数据（含个人任务/设置）
+RemindData/
+
+# 日志
+*.log
